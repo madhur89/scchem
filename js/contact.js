@@ -8,9 +8,9 @@
 // Replace these with your actual EmailJS credentials from https://www.emailjs.com/
 // ============================================================================
 const EMAILJS_CONFIG = {
-  publicKey: "user_everest_demo_key", // Replace with your EmailJS Public Key
-  serviceId: "service_everest_chem",   // Replace with your EmailJS Service ID
-  templateId: "template_rfq_inquiry"   // Replace with your EmailJS Template ID
+  publicKey: "19V6waClmY3BDSU2K", // Replace with your EmailJS Public Key
+  serviceId: "service_kjj4c4m",   // Replace with your EmailJS Service ID
+  templateId: "template_n682n5a"   // Replace with your EmailJS Template ID
 };
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -166,7 +166,7 @@ function initContactForm() {
     } catch (err) {
       console.error('EmailJS Transmission Error:', err);
       showFeedback(
-        'An error occurred while transmitting your inquiry via EmailJS. You can also reach our desk directly at <strong>info@evrchem.com</strong>.',
+        'An error occurred while transmitting your inquiry. Please try again or reach our desk directly at <strong>info@evrchem.com</strong>.',
         'error'
       );
     } finally {
